@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Uz dub - Bosh Sahifa</title>
+<link rel="stylesheet" href="style1.css" />
+<!-- tsParticles v2 to'g'ri CDN -->
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+</head>
+<body class="main-body">
+
+<!-- Particles fon (eng pastda, z-index:0) -->
+<div id="tsparticles"></div>
+
+<!-- Header -->
+<header class="header">
+    <div class="logo">
+        <h2>🎬 Uz dub</h2>
+    </div>
+    <nav class="navbar">
+        <a href="#">Bosh sahifa</a>
+        <a href="#">Kinolar</a>
+        <a href="#">Seriallar</a>
+        <a href="#">Animelar</a>
+        <a href="#">Multfilmlar</a>
+        <a href="#">Janrlar</a>
+        <a href="#">Top reyting</a>
+    </nav>
+    <div class="header-actions">
+        <div class="search-wrap">
+            <input type="text" id="searchInput" placeholder="Kino qidirish..." />
+            <button class="search-btn">🔍</button>
+        </div>
+        <button class="buy-premium-btn" onclick="openPremiumModal()">👑 Premium</button>
+        <button class="logout-header-btn" onclick="logoutUser()">🚪 Chiqish</button>
+    </div>
+</header>
+
+<!-- Hero Banner -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Kino dunyosiga<br><span>xush kelibsiz!</span></h1>
+        <p>O'zbek tilida eng yaxshi kinolar, seriallar va animelar</p>
+        <button class="hero-btn" onclick="document.querySelector('.movies').scrollIntoView({behavior:'smooth'})">🎬 Kinolarni ko'rish</button>
+    </div>
+</section>
+
+<!-- Trending Movies -->
+<section class="movies">
+    <div class="section-header">
+        <h2>🔥 Trending</h2>
+        <a href="#" class="see-all">Barchasini ko'rish →</a>
+    </div>
+    <div class="movie-grid">
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="avatar.jpg" alt="Avatar" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Avatar'" />
+                <div class="movie-overlay">
+                    <button class="watch-btn">▶ Ko'rish</button>
+                </div>
+                <span class="movie-badge">HD</span>
+            </div>
+            <div class="movie-info">
+                <h3>Avatar</h3>
+                <span class="movie-genre">Fantastika</span>
+            </div>
+        </div>
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="solo.jpg" alt="Solo Leveling 2" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Solo+Leveling+2'" />
+                <div class="movie-overlay">
+                    <button class="watch-btn">▶ Ko'rish</button>
+                </div>
+                <span class="movie-badge new-badge">YANGI</span>
+            </div>
+            <div class="movie-info">
+                <h3>Solo Leveling 2</h3>
+                <span class="movie-genre">Anime</span>
+            </div>
+        </div>
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="panda4.jpg" alt="Kung Fu Panda 4" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Kung+Fu+Panda+4'" />
+                <div class="movie-overlay">
+                    <button class="watch-btn">▶ Ko'rish</button>
+                </div>
+                <span class="movie-badge">HD</span>
+            </div>
+            <div class="movie-info">
+                <h3>Kung Fu Panda 4</h3>
+                <span class="movie-genre">Multfilm</span>
+            </div>
+        </div>
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="john.jpg" alt="John Wick 4" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=John+Wick+4'" />
+                <div class="movie-overlay">
+                    <button class="watch-btn">▶ Ko'rish</button>
+                </div>
+                <span class="movie-badge">4K</span>
+            </div>
+            <div class="movie-info">
+                <h3>John Wick 4</h3>
+                <span class="movie-genre">Boevik</span>
+            </div>
+        </div>
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="oppenheimer.jpg" alt="Oppenheimer" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Oppenheimer'" />
+                <div class="movie-overlay">
+                    <button class="watch-btn">▶ Ko'rish</button>
+                </div>
+                <span class="movie-badge">HD</span>
+            </div>
+            <div class="movie-info">
+                <h3>Oppenheimer</h3>
+                <span class="movie-genre">Drama</span>
+            </div>
+        </div>
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="guardians3.jpg" alt="Guardians 3" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Guardians+3'" />
+                <div class="movie-overlay">
+                    <button class="watch-btn">▶ Ko'rish</button>
+                </div>
+                <span class="movie-badge new-badge">YANGI</span>
+            </div>
+            <div class="movie-info">
+                <h3>Guardians of Galaxy 3</h3>
+                <span class="movie-genre">Marvel</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seriallar bo'limi -->
+<section class="movies serials-section">
+    <div class="section-header">
+        <h2>📺 Mashhur Seriallar</h2>
+        <a href="#" class="see-all">Barchasini ko'rish →</a>
+    </div>
+    <div class="movie-grid">
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="breakingbad.jpg" alt="Breaking Bad" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Breaking+Bad'" />
+                <div class="movie-overlay"><button class="watch-btn">▶ Ko'rish</button></div>
+                <span class="movie-badge">HD</span>
+            </div>
+            <div class="movie-info"><h3>Breaking Bad</h3><span class="movie-genre">Drama</span></div>
+        </div>
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="squid.jpg" alt="Squid Game" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Squid+Game'" />
+                <div class="movie-overlay"><button class="watch-btn">▶ Ko'rish</button></div>
+                <span class="movie-badge new-badge">YANGI</span>
+            </div>
+            <div class="movie-info"><h3>Squid Game 2</h3><span class="movie-genre">Koreya</span></div>
+        </div>
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="got.jpg" alt="Game of Thrones" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Game+of+Thrones'" />
+                <div class="movie-overlay"><button class="watch-btn">▶ Ko'rish</button></div>
+                <span class="movie-badge">HD</span>
+            </div>
+            <div class="movie-info"><h3>Game of Thrones</h3><span class="movie-genre">Fantaziya</span></div>
+        </div>
+        <div class="movie-card">
+            <div class="movie-img-wrap">
+                <img src="money.jpg" alt="Money Heist" onerror="this.src='https://via.placeholder.com/300x420/1a2a3a/ffc048?text=Money+Heist'" />
+                <div class="movie-overlay"><button class="watch-btn">▶ Ko'rish</button></div>
+                <span class="movie-badge">HD</span>
+            </div>
+            <div class="movie-info"><h3>Money Heist</h3><span class="movie-genre">Triller</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- Floating Buttons -->
+<button id="donateBtn" class="floating-btn donate-float" onclick="openDonate()">💸 Donat</button>
+<button id="chatBtn" class="floating-btn chat-float" onclick="openChat()">💬 Chat</button>
+
+<!-- Chat Box -->
+<div id="chatBox" class="float-box" style="display:none;">
+    <div class="chat-header" id="chatBoxHeader">
+        <span>💬 Uz Dub Chat <small>(Ushlab siljiting)</small></span>
+        <button class="close-btn" onclick="closeChat()">✖</button>
+    </div>
+    <div class="chat-body" id="messages"></div>
+    <div class="chat-input">
+        <input type="text" id="messageInput" placeholder="Xabar yozing..." />
+        <button id="sendBtn" onclick="sendMessage()">➤</button>
+    </div>
+</div>
+
+<!-- Donat oynasi -->
+<div id="donateBox" class="float-box donate-box" style="display:none;">
+    <div class="chat-header" id="donateBoxHeader">
+        <span>💸 Loyihani qo'llab-quvvatlang <small>(Ushlab siljiting)</small></span>
+        <button class="close-btn" onclick="closeDonate()">✖</button>
+    </div>
+    <div class="donate-body">
+        <p>Uz dub loyihasini qo'llab-quvvatlang va yangi filmlar tezroq chiqishiga hissa qo'shing!</p>
+        <p class="channel-alert">
+            📢 Rasmiy kanal: <a href="https://t.me/uz_dub_mangit" target="_blank">t.me/uz_dub_mangit</a>
+        </p>
+        <button class="click-btn" onclick="redirectToClick('8600123456789012', 5000)">💸 5 000 so'm (CLICK)</button>
+        <button class="click-btn" onclick="redirectToClick('8600123456789012', 10000)">💸 10 000 so'm (CLICK)</button>
+        <div class="card-info">
+            💳 <b>8600 1234 5678 9012</b><br>
+            <small>Doniyorbek (Uzcard)</small>
+        </div>
+        <p class="donate-alert">⚠️ To'lov qilgach, chekni adminga yuboring!</p>
+        <button class="telegram-admin-btn" onclick="window.open('https://t.me/Doniyorbek_2010_12_02', '_blank')">✈️ Chekni adminga yuborish</button>
+    </div>
+</div>
+
+<!-- Premium Buy Modal -->
+<div id="premiumBuyModal" class="premium-buy-overlay" style="display:none;">
+    <div class="premium-buy-box">
+        <button class="modal-close-x" onclick="closePremiumModal()">✖</button>
+        <h2 class="premium-title">👑 PREMIUM TA'RIFLAR</h2>
+        <p class="user-welcome">Uz Dub imkoniyatlaridan to'liq foydalaning</p>
+        <div class="premium-plans-container">
+            <button class="premium-plan-btn" onclick="redirectToClick('8600123456789012', 15000)">
+                <span class="plan-icon">💎</span>
+                <span class="plan-duration">1 Oylik Premium</span>
+                <span class="plan-price">15 000 so'm</span>
+            </button>
+            <button class="premium-plan-btn featured" onclick="redirectToClick('8600123456789012', 35000)">
+                <span class="plan-badge-top">Mashhur</span>
+                <span class="plan-icon">🔥</span>
+                <span class="plan-duration">3 Oylik Premium</span>
+                <span class="plan-price">35 000 so'm</span>
+            </button>
+            <button class="premium-plan-btn" onclick="redirectToClick('8600123456789012', 120000)">
+                <span class="plan-icon">🚀</span>
+                <span class="plan-duration">1 Yillik Premium</span>
+                <span class="plan-price">120 000 so'm</span>
+            </button>
+        </div>
+        <button class="modal-menu-btn" onclick="closePremiumModal()">← Orqaga qaytish</button>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>🎬 Uz dub</h2>
+            <p>Sifatli xizmat va zamonaviy yechimlar.</p>
+            <div class="social-links">
+                <a href="https://t.me/uz_dub_mangit" target="_blank">📢 Telegram</a>
+            </div>
+        </div>
+        <div class="footer-links">
+            <h3>Havolalar</h3>
+            <ul>
+                <li><a href="#">Bosh sahifa</a></li>
+                <li><a href="#">Biz haqimizda</a></li>
+                <li><a href="#">Xizmatlar</a></li>
+                <li><a href="#">Bog'lanish</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h3>Aloqa</h3>
+            <p>📧 mangituzdubno1@gmail.com</p>
+            <p>📞 +998 33 725 83 89</p>
+            <p>📍 Mang'it, Qoraqolpog'iston</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Uz dub. Barcha huquqlar himoyalangan.</p>
+    </div>
+</footer>
+
+<script>
+// ===== XAVFSIZLIK: Login tekshiruvi =====
+(function() {
+    let activeUser = localStorage.getItem("activeUser") || localStorage.getItem("username");
+    if (!activeUser) {
+        // index.html ga yo'naltirish (login.html emas - to'g'irlandi)
+        window.location.replace("index.html");
+    }
+})();
+
+// ===== TSPARTICLES - To'g'irlangan konfiguratsiya =====
+// Fon rangi CSS bilan mos (qora emas, shaffof)
+document.addEventListener("DOMContentLoaded", function() {
+    if (typeof tsParticles !== 'undefined') {
+        tsParticles.load("tsparticles", {
+            background: {
+                color: { value: "transparent" }  // Shaffof - CSS fon ko'rinadi
+            },
+            fpsLimit: 60,
+            particles: {
+                color: { value: "#FFC107" },
+                links: {
+                    enable: true,
+                    color: "#FFC107",
+                    distance: 150,
+                    opacity: 0.3,
+                    width: 1
+                },
+                move: {
+                    enable: true,
+                    speed: 1.5,
+                    direction: "none",
+                    outModes: { default: "bounce" }
+                },
+                number: { value: 60, density: { enable: true, area: 800 } },
+                opacity: { value: 0.5 },
+                shape: { type: "circle" },
+                size: { value: { min: 1, max: 3 } }
+            },
+            detectRetina: true
+        });
+    }
+
+    // Chat yuklash
+    loadMessages();
+
+    // Enter tugmasi
+    let msgInput = document.getElementById("messageInput");
+    if (msgInput) {
+        msgInput.addEventListener("keydown", function(e) {
+            if (e.key === "Enter") { e.preventDefault(); sendMessage(); }
+        });
+    }
+
+    // Drag & Drop
+    setupDraggable("chatBox", "chatBoxHeader");
+    setupDraggable("donateBox", "donateBoxHeader");
+});
+
+// ===== CHAT FUNKSIYALARI =====
+function loadMessages() {
+    let box = document.getElementById("messages");
+    if (!box) return;
+    let messages = JSON.parse(localStorage.getItem("chatMessages")) || [];
+    box.innerHTML = messages.length === 0
+        ? '<div class="no-msg">Hozircha xabar yo\'q...</div>'
+        : '';
+    messages.forEach(msg => {
+        let div = document.createElement("div");
+        let isAdmin = msg.sender === "premium" || msg.username === "Doniyorbek" || msg.sender === "admin";
+        div.className = "message " + (isAdmin ? "admin-message" : "user-message");
+        div.innerHTML = `${isAdmin ? '👑' : '👤'} <b>${escapeHtml(msg.username)}:</b> ${escapeHtml(msg.text)}<br><small>${msg.time}</small>`;
+        box.appendChild(div);
+    });
+    box.scrollTop = box.scrollHeight;
+}
+
+function escapeHtml(text) {
+    const div = document.createElement('div');
+    div.appendChild(document.createTextNode(text));
+    return div.innerHTML;
+}
+
+function sendMessage() {
+    let input = document.getElementById("messageInput");
+    if (!input) return;
+    let text = input.value.trim();
+    if (text === "") return;
+    let username = localStorage.getItem("activeUser") || localStorage.getItem("username") || "Foydalanuvchi";
+    let currentRole = localStorage.getItem("role") || "user";
+    let messages = JSON.parse(localStorage.getItem("chatMessages")) || [];
+    messages.push({
+        username: username,
+        sender: currentRole,
+        text: text,
+        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+    });
+    localStorage.setItem("chatMessages", JSON.stringify(messages));
+    input.value = "";
+    loadMessages();
+}
+
+// ===== CHAT VA DONAT =====
+function openChat() {
+    document.getElementById("chatBox").style.display = "flex";
+    document.getElementById("chatBtn").style.display = "none";
+    document.getElementById("donateBtn").style.display = "none";
+    loadMessages();
+}
+function closeChat() {
+    document.getElementById("chatBox").style.display = "none";
+    document.getElementById("chatBtn").style.display = "flex";
+    document.getElementById("donateBtn").style.display = "flex";
+}
+function openDonate() {
+    document.getElementById("donateBox").style.display = "flex";
+    document.getElementById("chatBtn").style.display = "none";
+    document.getElementById("donateBtn").style.display = "none";
+}
+function closeDonate() {
+    document.getElementById("donateBox").style.display = "none";
+    document.getElementById("chatBtn").style.display = "flex";
+    document.getElementById("donateBtn").style.display = "flex";
+}
+
+// ===== PREMIUM MODAL =====
+function openPremiumModal() {
+    document.getElementById("premiumBuyModal").style.display = "flex";
+}
+function closePremiumModal() {
+    document.getElementById("premiumBuyModal").style.display = "none";
+}
+// Modalni tashqarisiga bosib yopish
+document.getElementById("premiumBuyModal").addEventListener("click", function(e) {
+    if (e.target === this) closePremiumModal();
+});
+
+// ===== TO'LOV =====
+function redirectToClick(cardNumber, amount) {
+    let url = `https://my.click.uz/services/p2p?card_number=${cardNumber}&amount=${amount}`;
+    if (confirm(`${amount.toLocaleString()} so'm to'lov qilmoqchimisiz?`)) {
+        window.open(url, "_blank");
+    }
+}
+
+// ===== CHIQISH =====
+function logoutUser() {
+    if (confirm("Haqiqatan ham tizimdan chiqmoqchimisiz?")) {
+        localStorage.removeItem("activeUser");
+        localStorage.removeItem("username");
+        localStorage.removeItem("role");
+        window.location.replace("index.html");  // to'g'ri fayl nomi
+    }
+}
+
+// ===== DRAG & DROP =====
+function setupDraggable(boxId, headerId) {
+    const box = document.getElementById(boxId);
+    const header = document.getElementById(headerId);
+    if (!box || !header) return;
+    let isDragging = false, startX, startY, initialLeft, initialTop;
+
+    header.addEventListener("mousedown", (e) => {
+        if (e.target.closest("button") || e.target.tagName === "A") return;
+        isDragging = true;
+        const rect = box.getBoundingClientRect();
+        initialLeft = rect.left;
+        initialTop = rect.top;
+        startX = e.clientX;
+        startY = e.clientY;
+        box.style.bottom = "auto";
+        box.style.right = "auto";
+        box.style.left = initialLeft + "px";
+        box.style.top = initialTop + "px";
+        document.addEventListener("mousemove", onMouseMove);
+        document.addEventListener("mouseup", onMouseUp);
+        e.preventDefault();
+    });
+
+    function onMouseMove(e) {
+        if (!isDragging) return;
+        let newLeft = initialLeft + (e.clientX - startX);
+        let newTop = initialTop + (e.clientY - startY);
+        newLeft = Math.max(0, Math.min(newLeft, window.innerWidth - box.offsetWidth));
+        newTop = Math.max(0, Math.min(newTop, window.innerHeight - box.offsetHeight));
+        box.style.left = newLeft + "px";
+        box.style.top = newTop + "px";
+    }
+
+    function onMouseUp() {
+        isDragging = false;
+        document.removeEventListener("mousemove", onMouseMove);
+        document.removeEventListener("mouseup", onMouseUp);
+    }
+}
+</script>
+</body>
+</html>
